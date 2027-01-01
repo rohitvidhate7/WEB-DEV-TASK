@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive personal portfolio website styled with external CSS3, Flexbox, CSS Grid, Google Fonts, hover effects, and media queries.">
+  <title>Rohit | Web Development Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="badge">Week 2 &bull; Responsive CSS</span>
+      <h1>Rohit</h1>
+      <p class="tagline">Web Development Winter Intern &bull; Aspiring Frontend Developer</p>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card-section">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <figure class="avatar-box">
+          <img src="assets/profile-avatar.svg" alt="Stylized portrait avatar representing a web development intern">
+          <figcaption>Web Development Intern</figcaption>
+        </figure>
+        <div class="about-text">
+          <p>
+            Hello! I am <strong>Rohit</strong>, currently participating in the Web Development Winter Internship.
+            After building a strong semantic HTML5 structure in Week 1, this Week 2 update transforms the
+            portfolio with an external stylesheet (<code>style.css</code>).
+          </p>
+          <p>
+            The page now features a custom navy-and-teal color scheme, the <strong>Plus Jakarta Sans</strong>
+            Google Font, interactive hover effects, CSS Grid and Flexbox layouts, and mobile-first media
+            queries verified across multiple smartphone viewports.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="card-section">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>Semantic HTML5</li>
+        <li>External CSS3 Styling</li>
+        <li>Flexbox &amp; CSS Grid</li>
+        <li>Responsive Media Queries</li>
+        <li>Hover &amp; UI Transitions</li>
+        <li>Chrome DevTools Debugging</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="card-section">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="thumb-wrap">
+            <img src="assets/project-portfolio.svg" alt="Browser preview mockup of a personal portfolio website with three cards">
+          </div>
+          <div class="card-body">
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive portfolio styled with CSS custom properties, Google Fonts, card hover states, and fluid grid breakpoints.</p>
+            <a class="project-link" href="#top">View Live Page <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="thumb-wrap">
+            <img src="assets/project-event.svg" alt="Mockup of a campus Tech Fest 2027 event landing page with schedule and RSVP box">
+          </div>
+          <div class="card-body">
+            <h3>Campus Event Landing Page</h3>
+            <p>An informational event page concept structured with clear headings, schedule highlights, and an accessible RSVP section.</p>
+            <a class="project-link" href="#contact">Request Details <span>&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="thumb-wrap">
+            <img src="assets/project-directory.svg" alt="Mockup of a student resource directory featuring a search bar and organized resource list">
+          </div>
+          <div class="card-body">
+            <h3>Student Resource Directory</h3>
+            <p>A structured link directory organizing MDN Web Docs, HTML/CSS references, and beginner tutorials using semantic lists.</p>
+            <a class="project-link" href="https://developer.mozilla.org/en-US/docs/Learn/CSS" target="_blank" rel="noopener noreferrer">Explore MDN CSS <span>&rarr;</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card-section">
+      <h2>Contact Me</h2>
+      <form class="contact-form" action="#" method="post">
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <time datetime="2027">2027</time> Rohit &mdash; Web Development Winter Internship (Week 2).</p>
+    <p><small><a href="#top">Back to Top &uarr;</a></small></p>
+  </footer>
+
+</body>
+</html>
